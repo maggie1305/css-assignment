@@ -1,0 +1,108 @@
+/* ===============================
+   Global Page Styling
+   =============================== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ===============================
+   Header
+   =============================== */
+.header {
+    background: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #357ABD;
+}
+
+/* ===============================
+   Navigation
+   =============================== */
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    background: #eee;
+    padding: 10px;
+}
+
+.nav-bar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-bar a:hover {
+    color: #4a90e2;
+}
+
+/* ===============================
+   Main Container Layout
+   =============================== */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background: #f9fbff; /* helps visualize margins between cards */
+}
+
+/* ===============================
+   Card Sections - Box Model
+   =============================== */
+.card {
+    background: white;
+    padding: 20px;          /* Inside spacing (padding) */
+    margin: 10px;           /* Space outside the element (margin) */
+    border: 2px solid #ccc; /* Border boundary */
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    outline: 2px dashed #e57373; /* Outline (drawn outside the border). Useful for learning; not a margin. */
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #4a90e2;
+}
+
+/* Show content vs padding inside paragraphs */
+.card p {
+    background: #e8f0fe;       /* Makes padding area obvious inside the card */
+    border: 1px dashed #4a90e2; /* Highlights content boundary */
+    padding: 8px;
+}
+
+/* ===============================
+   Buttons
+   =============================== */
+.btn {
+    display: inline-block;
+    background: #4a90e2;
+    color: white;
+    padding: 10px 20px;  /* Padding makes button bigger */
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;    /* Margin separates button from text */
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #357ABD;
+}
+
+/* ===============================
+   Footer
+   =============================== */
+.footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
